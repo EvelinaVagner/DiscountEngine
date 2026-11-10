@@ -1,0 +1,11 @@
+C:\Users\eveli\OneDrive\Рабочий стол\DiscountEngine\src\DiscountEngine\bin\Debug\net10.0\DiscountEngine.deps.json
+C:\Users\eveli\OneDrive\Рабочий стол\DiscountEngine\src\DiscountEngine\bin\Debug\net10.0\DiscountEngine.dll
+C:\Users\eveli\OneDrive\Рабочий стол\DiscountEngine\src\DiscountEngine\bin\Debug\net10.0\DiscountEngine.pdb
+C:\Users\eveli\OneDrive\Рабочий стол\DiscountEngine\src\DiscountEngine\obj\Debug\net10.0\DiscountEngine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\eveli\OneDrive\Рабочий стол\DiscountEngine\src\DiscountEngine\obj\Debug\net10.0\DiscountEngine.AssemblyInfoInputs.cache
+C:\Users\eveli\OneDrive\Рабочий стол\DiscountEngine\src\DiscountEngine\obj\Debug\net10.0\DiscountEngine.AssemblyInfo.cs
+C:\Users\eveli\OneDrive\Рабочий стол\DiscountEngine\src\DiscountEngine\obj\Debug\net10.0\DiscountEngine.csproj.CoreCompileInputs.cache
+C:\Users\eveli\OneDrive\Рабочий стол\DiscountEngine\src\DiscountEngine\obj\Debug\net10.0\DiscountEngine.dll
+C:\Users\eveli\OneDrive\Рабочий стол\DiscountEngine\src\DiscountEngine\obj\Debug\net10.0\refint\DiscountEngine.dll
+C:\Users\eveli\OneDrive\Рабочий стол\DiscountEngine\src\DiscountEngine\obj\Debug\net10.0\DiscountEngine.pdb
+C:\Users\eveli\OneDrive\Рабочий стол\DiscountEngine\src\DiscountEngine\obj\Debug\net10.0\ref\DiscountEngine.dll
