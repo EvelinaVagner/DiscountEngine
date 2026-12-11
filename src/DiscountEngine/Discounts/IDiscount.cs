@@ -2,7 +2,7 @@ using DiscountEngine.Models;
 
 namespace DiscountEngine.Discounts;
 
-/// <summary>Этап, на котором применяется скидка (порядок важен).</summary>
+
 public enum DiscountStage
 {
     Quantity,     // 3 по цене 2
