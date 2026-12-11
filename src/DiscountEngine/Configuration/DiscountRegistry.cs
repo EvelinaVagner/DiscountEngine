@@ -2,10 +2,7 @@ using DiscountEngine.Discounts;
 
 namespace DiscountEngine.Configuration;
 
-/// <summary>
-/// Синглтон: единый реестр фабричных создателей.
-/// НЕ хранит заказ/корзину/breakdown — только регистрацию типов.
-/// </summary>
+
 public sealed class DiscountRegistry
 {
     private static readonly Lazy<DiscountRegistry> LazyInstance = new(() => new DiscountRegistry());
